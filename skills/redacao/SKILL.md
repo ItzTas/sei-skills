@@ -70,5 +70,6 @@ Andamento não se apaga: um envio duplicado fica no histórico para sempre.
 ## Armadilhas do MCP
 
 - `sei_ler_documento` em html devolve centenas de milhares de caracteres (brasão em base64); o harness salva em arquivo. Nunca leia o arquivo cru: use `scripts/seihtml.py`.
+- **"Processo não encontrado" para processo que existe.** `sei_consultar_processo` e `sei_arvore_processo` às vezes não acham um processo pelo número (com ponto, hífen ou só dígitos), enquanto outros abrem normalmente. Ele abre pelo **IdProcedimento** (id interno), passado no mesmo parâmetro: `sei_arvore_processo(protocolo_formatado="24265411")`. Para achar o id: `sei_pesquisar_processos(palavras_chave="<número do processo>")` traz documentos de **outros** processos que citam o número; leia um deles com `sei_ler_documento` e o link do número tem `id_protocolo=<id>`. Também dá para buscar pela especificação (nome do interessado, "Emenda nº 38/2026"). Não conclua que o número está errado antes de tentar o id.
 - `sei_pesquisar_processos`: `pagina` é **deslocamento por item** (`pagina=50` começa no 51º resultado), não número de página. `data_inicio`/`data_fim` não filtram pela data do documento. Busca com aspas ou acento pode voltar 0 mesmo havendo documentos; tente sem.
 - Os resultados de busca trazem CPF em `siglaUsuarioGerador`: nunca o copie para texto.
