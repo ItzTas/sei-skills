@@ -1,0 +1,8 @@
+{
+  "name": "sei",
+  "version": "0.1.0",
+  "description": "Redigir e revisar documentos no SEI (despacho, ofício, nota técnica, parecer, termos) no padrão da própria unidade, pelo MCP do SEI.",
+  "author": {
+    "name": "ItzTas"
+  }
+}

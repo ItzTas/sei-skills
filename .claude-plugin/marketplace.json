@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "sei",
+  "description": "Redigir e revisar documentos no SEI (despacho, ofício, nota técnica, parecer, termos) no padrão da própria unidade, pelo MCP do SEI.",
+  "owner": {
+    "name": "ItzTas"
+  },
+  "plugins": [
+    {
+      "name": "sei",
+      "description": "Redigir e revisar documentos no SEI (despacho, ofício, nota técnica, parecer, termos) no padrão da própria unidade, pelo MCP do SEI.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
