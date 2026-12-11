@@ -7,6 +7,7 @@ Antigravity.
 | Skill | Para que serve |
 |---|---|
 | `sei:redacao` | Rascunhar, criar e revisar despacho, ofício, memorando, circular, nota técnica, parecer, relatório, termos e certidão. Também confere o estado do processo antes de enviar, concluir, atribuir, dar ciência ou assinar. |
+| `sei:consulta` | Ler um processo pelo `IdProcedimento` quando o protocolo dá "Processo não encontrado", ler ou baixar um documento que dá "não encontrado via pesquisa", e saber por que uma árvore vazia não confirma nada. |
 
 A skill escreve como os documentos recentes de quem está usando, e não como um manual genérico.
 Antes do primeiro rascunho, ela lê 2 ou 3 documentos do mesmo tipo feitos pela pessoa ou pela
